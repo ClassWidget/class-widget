@@ -1,0 +1,14 @@
+{
+  "app": { "title": "Class Widget" },
+  "landing": {
+    "title": "Class Widget classroom tools",
+    "teacher": "Teacher",
+    "display": "Display",
+    "pair": "Pair",
+    "language": "Language"
+  },
+  "teacher": { "title": "Teacher" },
+  "display": { "title": "Display" },
+  "pair": { "title": "Device pairing" },
+  "lang": { "zh-TW": "繁體中文", "en": "English" }
+}

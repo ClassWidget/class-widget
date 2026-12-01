@@ -1,0 +1,39 @@
+# deps / build
+node_modules/
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# secrets — never commit (public repo)
+.env
+.env.*
+!.env.example
+*service-account*.json
+*serviceAccount*.json
+*-adminsdk-*.json
+.dev.vars
+.dev.vars.*
+
+# claude local settings
+.claude/settings.local.json
+
+# firebase / wrangler local state
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+.wrangler/
+
+# test output
+playwright-report/
+test-results/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# source docs not for repo
+*.docx

@@ -1,0 +1,6 @@
+name = "class-widget-worker"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+
+[vars]
+ALLOWED_ORIGINS = "http://localhost:5173,https://class-widget-3e6bf.web.app,https://class-widget-3e6bf.firebaseapp.com"

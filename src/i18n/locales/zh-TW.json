@@ -1,0 +1,14 @@
+{
+  "app": { "title": "Class Widget" },
+  "landing": {
+    "title": "Class Widget 課堂小工具",
+    "teacher": "教師端",
+    "display": "大屏端",
+    "pair": "配對",
+    "language": "語言"
+  },
+  "teacher": { "title": "教師端" },
+  "display": { "title": "大屏端" },
+  "pair": { "title": "裝置配對" },
+  "lang": { "zh-TW": "繁體中文", "en": "English" }
+}
