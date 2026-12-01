@@ -4,18 +4,19 @@
 
 ## P0 專案建置
 - [ ] ⚠ 暫停 OneDrive 同步（每次實作前）
-- [ ] 使用者：建立專用 Google 帳號 → 用它註冊 GitHub、Firebase、Cloudflare
-- [ ] 安裝 GitHub CLI（`winget install GitHub.cli`）並 `gh auth login`
+- [x] 使用者：建立專用 Google 帳號 → 用它註冊 GitHub、Firebase、Cloudflare
+- [x] 安裝 GitHub CLI（`winget install GitHub.cli`）並 `gh auth login`
 - [x] `firebase login:add`（專用帳號；全域預設維持個人帳號）
-- [ ] 建立 `firebase.json` 後，在專案目錄執行 `firebase login:use class.widget@gmail.com`（只對此專案生效）
-- [ ] 專案層級 git 身分：`ClassWidget` / GitHub noreply 信箱（不改全域設定）
-- [ ] `git init` + 建立 GitHub 公開 repo（不放開源授權，README 註明 All rights reserved）
-- [ ] `.gitignore`：`.env*`、service account、`.claude/settings.local.json`
-- [ ] Vite + React + TS + Tailwind + ESLint/Prettier
-- [ ] 建立 Firebase 專案（Auth / Firestore / Hosting，Spark）
-- [ ] Cloudflare Worker 骨架（Hono + Wrangler）
-- [ ] GitHub Actions：lint、test、部署到 Hosting
-- [ ] i18n 骨架（zh-TW / en）
+- [x] 建立 `firebase.json` 後，在專案目錄執行 `firebase login:use class.widget@gmail.com`（只對此專案生效）
+- [x] 專案層級 git 身分：`ClassWidget` / GitHub noreply 信箱（不改全域設定）
+- [x] `git init` + 建立 GitHub 公開 repo（不放開源授權，README 註明 All rights reserved）
+- [x] `.gitignore`：`.env*`、service account、`.claude/settings.local.json`
+- [x] Vite + React + TS + Tailwind + ESLint/Prettier
+- [x] 建立 Firebase 專案（Firestore asia-east1、Hosting 站台 `class-widget-3e6bf`；deny-all rules 已部署）
+- [ ] Firebase Auth：主控台啟用 Google 登入（P1 開頭做）
+- [x] Cloudflare Worker 骨架（Hono + Wrangler），已部署 `class-widget-worker.class-widget-worker.workers.dev/health`
+- [x] GitHub Actions：lint、test、部署到 Hosting
+- [x] i18n 骨架（zh-TW / en）
 
 ## P1 身分與同步
 - [ ] Google 登入
